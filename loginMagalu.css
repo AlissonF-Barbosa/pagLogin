@@ -1,0 +1,71 @@
+body{
+  background: #ececec;
+}
+
+#borda{
+  background: white;
+  width: 325px;
+  height: 410px;
+  margin: auto;
+  margin-top: 50px;
+  border-radius: 8px;
+}
+img{
+  display: block;
+  width: 200px;
+  height: auto;
+  margin: auto;
+}
+#txt1{
+  font: normal 13pt Arial;
+  text-align: center;
+  margin-top: -250px;
+  color: #655f65;
+}
+#txt2 {
+  font: normal 13pt Arial;
+  text-align: center;
+  color: #048cfc;
+  font-weight: bold;
+  margin-top: -12px;
+}
+#camplogs{
+  text-align: center;
+  margin-top: 10px;
+}
+#usuario{
+  width: 250px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding-left: 8px;
+}
+#senha{
+  width: 250px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding-left: 8px;
+}
+#recuperar{
+  display: block;
+  color: #5cd4fc;
+  font: normal 8pt Arial;
+  margin-left: 160px;
+  margin-top: -8px;
+}
+#botao{
+  width: 265px;
+  height: 40px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  color: white;
+  background: #048cfc;
+  margin-top: 15px;
+}
+p#copyw{
+  text-align: center;
+  font: normal 10pt Arial;
+  font-style: italic;
+  margin-top: 60px;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Entrar em MAGALU</title>
+  <link rel="stylesheet" href="loginMagalu.css">
+</head>
+<body>
+  <header>
+    
+  </header>
+  
+  <section>
+    <div id="borda">
+      <img class="logo" src="logoMagalu.png" alt="logo-magalu">
+    </div>
+    
+    <!--<p id="txt1">Access your account to continue in</p>-->
+       <p id="txt1">Acesse sua conta para continuar em</p>
+       <p id="txt2">App dos Magalus</p>
+    
+     <div id="camplogs">
+        <input placeholder="Usuário" type="text" id="usuario">
+         <br><br>
+        <input placeholder="Senha" type="password" id="senha">         
+         <br><br>
+         <a id="recuperar" href="recuperarSenha">Esqueceu sua senha? </a>
+        <input type="button" value="Continue" id="botao" onclick="entrar()">
+    </div>
+    
+    <div id="res"></div>
+    
+    
+  </section>
+  
+  <footer>
+    <p id="copyw">&copy; App dos Magalus 1.0.0 - Desenvolvido por Alisson F.</p>
+  </footer>
+  
+  <script>
+  
+    function entrar(){
+  
+    var teste = document.getElementById('res')
+  
+    var usuario = document.getElementById('usuario')
+    var usuariovalid = usuario.value
+    //usuario = usuario.value > transforma em string
+    var senha = document.getElementById('senha')
+    var senhavalid = senha.value
+    
+      
+    if(usuariovalid == 'Alisson.barbosa' && senhavalid == 'Campainha1001'){
+      window.location.href = "proximaPag.html"
+    }else{
+      alert('Usuário ou senha inválidos!')
+    }
+     //teste.innerHTML = `${usuariovalid}`
+     usuario.focus()
+     usuario. value = ""
+     
+     senha.value = ""
+    }
+    
+  </script>
+</body>
+</html>
